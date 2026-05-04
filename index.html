@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>清元艺考音乐部｜音乐艺考冲刺与校园体验中心</title>
+  <meta name="description" content="清元艺考音乐部，音乐艺考冲刺、校园体验、名师指导。100元锁定试听名额，到校报名抵扣2000元学费。">
+  <style>
+    :root{
+      --bg:#03110d;--bg2:#061b14;--card:rgba(255,255,255,.07);--card2:rgba(255,255,255,.105);
+      --gold:#f2d680;--gold2:#c99b37;--green:#25d66f;--green2:#12a65a;
+      --muted:#b8c8c0;--line:rgba(255,255,255,.14);--cream:#f7f1df;--ink:#09221a;
+      --shadow:0 28px 80px rgba(0,0,0,.32);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;background:var(--bg);color:#fff;overflow-x:hidden}
+    a{text-decoration:none;color:inherit} img{max-width:100%;display:block}
+    .container{width:min(1180px,92vw);margin:0 auto}
+    .nav{position:sticky;top:0;z-index:50;background:rgba(4,24,17,.78);backdrop-filter:blur(18px);border-bottom:1px solid rgba(242,214,128,.16)}
+    .nav-inner{height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:14px;min-width:230px}.brand img{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 8px 24px rgba(37,214,111,.22))}.brand-title{font-weight:950;font-size:20px;line-height:1.1}.brand-sub{font-size:11px;letter-spacing:4px;color:var(--gold);font-weight:800;margin-top:5px}
+    .nav-links{display:flex;gap:10px;align-items:center}.nav-links a{border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:9px 15px;color:#eaf5ef;font-weight:750;font-size:14px;background:rgba(255,255,255,.035);transition:.25s}.nav-links a:hover{border-color:rgba(242,214,128,.62);color:var(--gold);transform:translateY(-1px)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:linear-gradient(135deg,var(--green),#62ee9a);color:#03110d;font-weight:950;padding:14px 25px;box-shadow:0 16px 44px rgba(37,214,111,.28);transition:.25s}.btn:hover{transform:translateY(-2px);box-shadow:0 22px 56px rgba(37,214,111,.36)}.btn.alt{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.28);box-shadow:none}.btn.gold{background:linear-gradient(135deg,#f5d77d,#c99225);color:#071410}
+    .hero{position:relative;background:radial-gradient(circle at 76% 18%,rgba(37,214,111,.22),transparent 34%),radial-gradient(circle at 10% 25%,rgba(242,214,128,.15),transparent 33%),linear-gradient(135deg,#0b2319 0%,#04130f 56%,#092b1f 100%);padding:86px 0 78px;overflow:hidden}.hero:before{content:"";position:absolute;inset:-160px -80px auto auto;width:520px;height:520px;border-radius:50%;background:rgba(37,214,111,.1);filter:blur(48px)}.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;position:relative;z-index:1}.tag{display:inline-flex;border:1px solid rgba(242,214,128,.68);color:var(--gold);border-radius:999px;padding:10px 18px;font-weight:900;margin-bottom:26px;background:rgba(242,214,128,.06)}
+    h1,h2,h3,p{margin-top:0}.hero h1{font-size:68px;line-height:1.05;margin:0 0 24px;font-weight:950;letter-spacing:-2.8px}.hero h1 span{color:var(--gold)}.hero p.lead{font-size:21px;line-height:1.9;color:#d8e5de;margin:0 0 28px;font-weight:650}.hero-actions{display:flex;gap:18px;flex-wrap:wrap;margin:30px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}.stat{border:1px solid var(--line);border-radius:20px;padding:20px;background:rgba(255,255,255,.045);backdrop-filter:blur(10px)}.stat strong{display:block;color:var(--gold);font-size:28px}.stat small{color:var(--muted);font-weight:750}
+    .hero-card{border:1px solid rgba(255,255,255,.18);border-radius:34px;overflow:hidden;background:rgba(255,255,255,.06);box-shadow:var(--shadow);transform:translateZ(0)}.hero-card img{width:100%;height:560px;object-fit:cover;transition:transform .7s ease}.hero-card:hover img{transform:scale(1.035)}.hero-caption{padding:24px 28px;background:linear-gradient(180deg,rgba(4,22,16,.78),rgba(5,17,13,.96))}.eyebrow{color:var(--gold);letter-spacing:4px;font-weight:950;font-size:12px}.hero-caption h2{font-size:34px;margin:8px 0 8px}.hero-caption p{font-size:16px;line-height:1.7;color:#d2ddd8;margin:0}
+    .section{padding:92px 0}.section.light{background:linear-gradient(180deg,#fbf5e6,#f5ecd6);color:var(--ink)}.section.dark{background:linear-gradient(180deg,#061a14,#03110d)}.center{text-align:center}.section-head{margin-bottom:46px}.section-head h2{font-size:44px;line-height:1.16;margin:8px 0 14px;font-weight:950;letter-spacing:-1.2px}.section-head p{color:#66736d;font-size:18px;line-height:1.8}.section.dark .section-head p{color:#c8d9d1}
+    .photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.photo-card{position:relative;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 18px 44px rgba(0,0,0,.12);border:1px solid rgba(0,0,0,.06);transition:.28s}.photo-card:hover{transform:translateY(-6px);box-shadow:0 26px 62px rgba(0,0,0,.18)}.photo-card img{height:320px;width:100%;object-fit:cover;transition:transform .55s ease}.photo-card:hover img{transform:scale(1.045)}.photo-card.tall img{height:430px}.photo-info{padding:20px 22px}.photo-info h3{margin:0 0 8px;font-size:22px}.photo-info p{margin:0;color:#65706b;line-height:1.7}
+    .experience{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}.experience .photo-card:first-child{grid-row:span 2}.experience .photo-card:first-child img{height:690px}.experience .photo-card:not(:first-child) img{height:287px}
+    .teachers{display:grid;grid-template-columns:1fr 1.08fr 1.36fr 1.08fr 1fr;gap:18px;align-items:end}.teacher{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.045));border:1px solid rgba(255,255,255,.16);border-radius:28px;overflow:hidden;box-shadow:0 22px 58px rgba(0,0,0,.28);backdrop-filter:blur(14px);transition:.28s}.teacher:hover{transform:translateY(-8px)}.teacher img{width:100%;height:340px;object-fit:cover;object-position:top center;transition:transform .5s ease}.teacher:hover img{transform:scale(1.045)}.teacher.small img{height:300px}.teacher.main{border:2px solid rgba(242,214,128,.72);transform:translateY(-18px);background:linear-gradient(180deg,rgba(242,214,128,.18),rgba(255,255,255,.055));box-shadow:0 28px 80px rgba(242,214,128,.13),0 24px 70px rgba(0,0,0,.36)}.teacher.main:hover{transform:translateY(-26px)}.teacher.main img{height:470px}.teacher-info{padding:20px}.teacher-info h3{font-size:25px;margin:0 0 8px}.teacher-info .role{color:var(--gold);font-weight:950;margin-bottom:12px}.teacher-info p{color:#d4e1db;line-height:1.72;margin:0;font-size:14px}.teacher.main .teacher-info h3{font-size:34px}.teacher.main .teacher-info p{font-size:15px}
+    .course-grid,.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.course-card,.guide-card{border:1px solid var(--line);border-radius:28px;padding:30px;background:rgba(255,255,255,.065);backdrop-filter:blur(14px);transition:.25s}.course-card:hover,.guide-card:hover{transform:translateY(-5px);border-color:rgba(242,214,128,.42)}.course-card h3,.guide-card h3{font-size:25px;margin:0 0 12px;color:var(--gold)}.course-card p,.guide-card p{color:#d4e1db;line-height:1.82;margin:0}.guide-table{margin-top:26px;border:1px solid rgba(255,255,255,.14);border-radius:22px;overflow:hidden;background:rgba(255,255,255,.055);backdrop-filter:blur(12px)}.guide-table table{width:100%;border-collapse:collapse}.guide-table th,.guide-table td{padding:17px 18px;border-bottom:1px solid rgba(255,255,255,.10);text-align:left;line-height:1.5}.guide-table th{color:var(--gold);background:rgba(242,214,128,.08)}.guide-table tr:last-child td{border-bottom:none}.guide-table td{color:#d7e4dd}
+    .cta{background:radial-gradient(circle at 90% 10%,rgba(37,214,111,.18),transparent 34%),linear-gradient(135deg,#072116,#123f2b);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.cta-box{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:center}.qr{background:#fff;padding:16px;border-radius:26px;box-shadow:0 20px 50px rgba(0,0,0,.28)}.contact{font-size:18px;line-height:2;color:#e7f1ec}.footer{padding:34px 0;background:#020b08;color:#9fb1aa}.mobile-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:99;background:rgba(4,24,17,.96);padding:10px 14px;border-top:1px solid var(--line)}.mobile-bar .btn{width:100%}
+    @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}.hero-grid>*{animation:rise .75s ease both}.hero-grid>*:nth-child(2){animation-delay:.12s}.section .container{animation:rise .7s ease both;animation-timeline:view();animation-range:entry 0% cover 22%}
+    @media(max-width:980px){.nav-links{display:none}.hero-grid,.cta-box{grid-template-columns:1fr}.hero{padding:52px 0}.hero h1{font-size:44px;letter-spacing:-1.5px}.hero p.lead{font-size:17px}.hero-card img{height:420px}.stats{grid-template-columns:1fr}.photo-grid,.experience,.course-grid,.guide-grid{grid-template-columns:1fr}.experience .photo-card:first-child{grid-row:auto}.experience .photo-card:first-child img,.experience .photo-card:not(:first-child) img{height:auto}.teachers{grid-template-columns:1fr}.teacher,.teacher.main{transform:none}.teacher:hover,.teacher.main:hover{transform:translateY(-4px)}.teacher img,.teacher.small img,.teacher.main img{height:auto;max-height:540px}.mobile-bar{display:block}body{padding-bottom:72px}.nav-inner{height:78px}.brand img{width:52px;height:52px}.brand-title{font-size:17px}.brand-sub{font-size:9px}.section{padding:64px 0}.section-head h2{font-size:34px}.guide-table{overflow:auto}.guide-table table{min-width:760px}.cta-box{gap:28px}}
+  
+/* V4 conversion layer */
+.conversion-strip{
+  margin:22px 0 0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+}
+.conversion-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:9px 14px;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:999px;
+  background:rgba(255,255,255,.06);
+  color:#f6e7b0;
+  font-size:14px;
+  backdrop-filter: blur(12px);
+}
+.float-convert{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  z-index:99;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  align-items:flex-end;
+}
+.float-convert a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  color:#04130d;
+  background:linear-gradient(135deg,#24e07a,#b4f06f);
+  border-radius:999px;
+  padding:13px 18px;
+  font-weight:800;
+  box-shadow:0 12px 34px rgba(36,224,122,.28);
+}
+.float-card{
+  display:none;
+  width:210px;
+  padding:14px;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:18px;
+  background:rgba(3,22,17,.86);
+  backdrop-filter:blur(18px);
+  color:#fff;
+  box-shadow:0 20px 50px rgba(0,0,0,.36);
+}
+.float-convert:hover .float-card{display:block}
+.float-card img{
+  width:100%;
+  border-radius:12px;
+  background:#fff;
+}
+.teacher-badge{
+  display:inline-flex;
+  margin:8px 0 4px;
+  padding:6px 12px;
+  border-radius:999px;
+  background:linear-gradient(135deg,#ffe7a3,#c99a32);
+  color:#07140f;
+  font-size:13px;
+  font-weight:900;
+  letter-spacing:.08em;
+}
+.scene-label{
+  position:absolute;
+  left:16px;
+  top:16px;
+  padding:8px 12px;
+  border-radius:999px;
+  background:rgba(3,22,17,.72);
+  color:#f8e7ad;
+  font-size:13px;
+  font-weight:800;
+  backdrop-filter:blur(10px);
+}
+.guide-note{
+  margin:0 auto 20px;
+  max-width:760px;
+  color:rgba(255,255,255,.72);
+  text-align:center;
+  font-size:14px;
+}
+.guide-filters{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:20px;
+}
+.guide-filters span{
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:999px;
+  padding:8px 14px;
+  color:#f6e7b0;
+  background:rgba(255,255,255,.05);
+  font-size:14px;
+}
+.cta-hotline{
+  margin-top:14px;
+  color:rgba(255,255,255,.78);
+  font-size:14px;
+}
+@media(max-width:760px){
+  .float-convert{right:14px;bottom:14px}
+  .float-card{display:none!important}
+  .conversion-pill{font-size:12px;padding:8px 10px}
+}
+
+
+/* V4.1 layout fix */
+header, .site-header {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 80;
+}
+.nav, .navbar, .nav-inner, .header-inner, header > div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  box-sizing: border-box;
+}
+.nav-menu, .menu, .nav-links {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: nowrap !important;
+  min-width: 0;
+}
+.nav-menu a, .menu a, .nav-links a, header nav a {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  line-height: 1 !important;
+  writing-mode: horizontal-tb !important;
+  text-orientation: mixed !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+header .btn, header .cta, header a[href*="qyyk.vercel.app"] {
+  min-width: 116px;
+  height: 46px;
+  padding: 0 22px !important;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.conversion-strip {
+  margin: 20px 0 0 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  align-items: center;
+  justify-content: flex-start;
+  max-width: 720px;
+  position: static !important;
+}
+.conversion-pill {
+  writing-mode: horizontal-tb !important;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.hero-actions, .actions, .cta-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.hero-actions a, .actions a, .cta-row a {
+  white-space: nowrap;
+}
+@media (max-width: 980px) {
+  .nav-menu, .menu, .nav-links { gap: 8px; }
+  .nav-menu a, .menu a, .nav-links a, header nav a {
+    font-size: 13px;
+    padding: 8px 10px !important;
+  }
+}
+@media (max-width: 760px) {
+  header, .site-header {
+    position: relative;
+    min-height: auto;
+    padding: 14px 0;
+  }
+  .nav, .navbar, .nav-inner, .header-inner, header > div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .nav-menu, .menu, .nav-links {
+    width: 100%;
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding-bottom: 4px;
+  }
+}
+
+
+/* V4.2 clean header override */
+.guide-filters,
+.guide-note { display:none !important; }
+
+header,
+.site-header {
+  height: 86px !important;
+  min-height: 86px !important;
+  padding: 0 42px !important;
+  overflow: visible !important;
+}
+
+header > div,
+.header-inner,
+.nav-inner,
+.navbar,
+.nav {
+  height: 86px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 28px !important;
+  width: 100% !important;
+}
+
+.nav-menu,
+.nav-links,
+.menu,
+header nav {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 14px !important;
+  flex-wrap: nowrap !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+.nav-menu a,
+.nav-links a,
+.menu a,
+header nav a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 38px !important;
+  padding: 0 16px !important;
+  border-radius: 999px !important;
+  white-space: nowrap !important;
+  writing-mode: horizontal-tb !important;
+  line-height: 1 !important;
+  flex-shrink: 0 !important;
+}
+
+header a[href*="qyyk.vercel.app"],
+header .btn,
+header .cta {
+  height: 48px !important;
+  min-width: 128px !important;
+  padding: 0 24px !important;
+  border-radius: 999px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  white-space: nowrap !important;
+  line-height: 1 !important;
+}
+
+@media (max-width: 900px) {
+  header, .site-header {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 14px 18px !important;
+  }
+  header > div,
+  .header-inner,
+  .nav-inner,
+  .navbar,
+  .nav {
+    height: auto !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+  }
+  .nav-menu,
+  .nav-links,
+  .menu,
+  header nav {
+    width: 100% !important;
+    overflow-x: auto !important;
+    justify-content: flex-start !important;
+    padding-bottom: 4px !important;
+  }
+}
+
+
+/* V5.1 conversion upgrade */
+.urgency-note{
+  margin-top:14px;
+  color:#f7d47a;
+  font-size:14px;
+  letter-spacing:.02em;
+}
+.contact-highlight{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  justify-content:center;
+  margin-top:22px;
+}
+.contact-highlight a{
+  text-decoration:none;
+}
+.soft-lead-section{
+  margin:70px auto 0;
+  max-width:980px;
+  padding:34px;
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:28px;
+  background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(255,255,255,.03));
+  backdrop-filter:blur(18px);
+  box-shadow:0 30px 80px rgba(0,0,0,.28);
+}
+.soft-lead-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:28px;
+  align-items:center;
+}
+.soft-lead-title{
+  font-size:30px;
+  font-weight:900;
+  margin:0 0 10px;
+}
+.soft-lead-desc{
+  color:rgba(255,255,255,.76);
+  line-height:1.8;
+  margin:0;
+}
+.soft-lead-actions{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.soft-lead-actions a{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:48px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:900;
+}
+.soft-lead-primary{
+  background:linear-gradient(135deg,#20df79,#b6f470);
+  color:#04130d;
+}
+.soft-lead-secondary{
+  border:1px solid rgba(255,255,255,.22);
+  color:#f6e7b0;
+  background:rgba(255,255,255,.05);
+}
+.qr-caption{
+  margin-top:10px;
+  color:rgba(255,255,255,.7);
+  font-size:13px;
+}
+@media(max-width:760px){
+  .soft-lead-grid{grid-template-columns:1fr}
+  .soft-lead-section{padding:24px;margin-top:46px}
+  .soft-lead-title{font-size:24px}
+}
+
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top"><img src="images/logo.png" alt="清元艺考Logo"><div><div class="brand-title">清元艺考音乐部</div><div class="brand-sub">QINGYUAN MUSIC</div></div></a>
+    <nav class="nav-links"><a href="#campus">校园环境</a><a href="#experience">五一体验</a><a href="#teachers">师资团队</a><a href="#courses">课程体系</a><a href="#guide">艺考指南</a>
+
+</nav>
+    <a class="btn" href="https://qyyk.vercel.app" target="_blank">立即报名</a>
+
+
+
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="tag">五一开放校园体验 · 预约试听 · 校区参观 · 游学体验</div>
+      <h1>清元艺考音乐部<br><span>音乐艺考冲刺与校园体验中心</span></h1>
+      <p class="lead">欧式校园环境｜专业音乐教学团队｜声乐、器乐、小三门与文化课双轨提升。</p>
+      <div class="hero-actions"><a class="btn" href="https://qyyk.vercel.app" target="_blank">立即报名锁定名额</a>
+<p class="urgency-note">仅限30人小班 · 100元锁定试课名额 · 到校报名可抵2000元学费</p>
+<div class="conversion-strip">
+  <span class="conversion-pill">昆明艺考小班制</span>
+  <span class="conversion-pill">住宿生活配套</span>
+  <span class="conversion-pill">名师一对一规划</span>
+  <span class="conversion-pill">100元锁名额 · 到校抵2000</span>
+</div>
+<a class="btn alt" href="#campus">查看校园环境</a></div>
+      <div class="stats"><div class="stat"><strong>100元</strong><small>锁定试听名额</small></div><div class="stat"><strong>抵2000</strong><small>到校报名抵学费</small></div><div class="stat"><strong>1对1</strong><small>专业方向规划</small></div></div>
+    </div>
+    <div class="hero-card"><img src="assets/env/campus2.jpg" alt="校园环境"><div class="hero-caption"><div class="eyebrow">QINGYUAN CAMPUS</div><h2>欧式校园环境</h2><p>沉浸式艺考学习空间 · 试课参观开放中</p></div></div>
+  </div>
+</section>
+<section class="section light" id="campus"><div class="container"><div class="section-head center"><div class="eyebrow">CAMPUS</div><h2>为什么家长第一次来，就会记住清元？</h2><p>校园环境、教学空间、住宿与食堂完整展示，先让家长愿意来，再建立专业信任。</p></div><div class="photo-grid"><div class="photo-card"><img src="assets/env/campus1.jpg"><div class="photo-info"><h3>校园外景</h3><p>环境优美，适合集中学习。</p></div></div><div class="photo-card"><img src="assets/env/campus2.jpg"><div class="photo-info"><h3>校园环境</h3><p>欧式建筑氛围，沉浸式学习。</p></div></div><div class="photo-card"><img src="assets/env/campus_outside.jpg"><div class="photo-info"><h3>校外环境</h3><p>视野开阔，配套成熟。</p></div></div></div></div></section>
+<section class="section light" id="experience"><div class="container"><div class="section-head center"><div class="eyebrow">EXPERIENCE</div><h2>五一到校体验内容</h2><p>听、看、测、聊，一次完成专业测评与升学规划。</p></div><div class="experience"><div class="photo-card"><img src="assets/env/auditorium.jpg"><div class="photo-info"><h3>演播厅环境</h3><p>专业设备 · 声光一体 · 沉浸式学习体验</p></div></div><div class="photo-card"><img src="assets/env/classroom.jpg"><div class="photo-info"><h3>理论课教室</h3><p>宽敞明亮 · 设备完善 · 专注学习环境</p></div></div><div class="photo-card"><img src="assets/env/piano.jpg"><div class="photo-info"><h3>琴房</h3><p>独立练习空间，保障专业训练效率。</p></div></div></div></div></section>
+<section class="section dark" id="teachers"><div class="container"><div class="section-head center"><div class="eyebrow">FACULTY</div><h2>核心师资团队</h2><p>以潘艳仙校长为核心，联合声乐、钢琴、理论与艺考规划导师，形成完整教学闭环。</p></div><div class="teachers">
+<div class="teacher small"><img src="assets/teachers/tao.jpg"><div class="teacher-info"><h3>陶建阿成</h3><div class="role">音乐部艺术总监</div><p>彝族男高音歌唱家，声乐表演硕士。拥有丰富舞台实践与艺考教学经验，注重声音表达与舞台感染力训练。</p></div></div>
+<div class="teacher"><img src="assets/teachers/shi.jpg"><div class="teacher-info"><h3>石校昆</h3><div class="role">音乐部总监</div><p>深耕音乐艺考教学多年，擅长声乐专业方向规划与阶段性训练方案制定。</p></div></div>
+<div class="teacher main"><img src="assets/teachers/pan.jpg"><div class="teacher-info"><h3>潘艳仙</h3>
+<span class="teacher-badge">首席导师</span><div class="role">音乐部校长</div><p>音乐部教学与管理负责人，统筹艺考教学体系、学生升学规划与家校沟通，关注每位学生的专业成长与录取结果。</p></div></div>
+<div class="teacher"><img src="assets/teachers/he.jpg"><div class="teacher-info"><h3>何普瓦</h3><div class="role">钢琴教学总监</div><p>负责钢琴方向教学体系建设，重视基础能力、作品处理与考试表现训练。</p></div></div>
+<div class="teacher small"><img src="assets/teachers/deng.jpg"><div class="teacher-info"><h3>邓朝旭</h3><div class="role">理论教学总监</div><p>毕业于中央音乐学院音乐教育专业，从事艺考乐理、视唱练耳与声乐教学二十余年，所教学生成绩优异。</p></div></div>
+</div></div></section>
+<section class="section dark" id="courses"><div class="container"><div class="section-head center"><div class="eyebrow">COURSES</div><h2>课程体系</h2><p>围绕音乐艺考核心科目，建立专业课与文化课双线提升路径。</p></div><div class="course-grid"><div class="course-card"><h3>声乐 / 器乐</h3><p>基础能力、曲目选择、作品处理、考场表现，全流程训练。</p></div><div class="course-card"><h3>小三门</h3><p>乐理、视唱、练耳系统化训练，强化统考与校考得分能力。</p></div><div class="course-card"><h3>文化课规划</h3><p>结合专业进度安排文化课复习节奏，减少时间浪费。</p></div></div></div></section>
+<section class="section light"><div class="container"><div class="section-head center"><div class="eyebrow">LIFE</div><h2>住宿与生活保障</h2><p>住宿、餐饮、学习空间完整配套，家长更放心，学生更专注。</p></div><div class="photo-grid"><div class="photo-card"><img src="assets/env/apartment_living.jpg"><div class="photo-info"><h3>公寓客厅</h3><p>舒适公共空间，便于课后休息与交流。</p></div></div><div class="photo-card"><img src="assets/env/apartment_bedroom.jpg"><div class="photo-info"><h3>公寓卧室</h3><p>整洁住宿环境，保障规律作息。</p></div></div><div class="photo-card"><img src="assets/env/canteen.jpg"><div class="photo-info"><h3>食堂自助餐</h3><p>营养美味，科学搭配，自助品种丰富。</p></div></div></div></div></section>
+<section class="section dark" id="guide"><div class="container"><div class="section-head center"><div class="eyebrow">GUIDE</div><h2>艺考指南</h2><p>面向家长和学生整理院校报考资料、往年分数线、录取规则与备考节奏。</p></div><div class="guide-grid"><div class="guide-card"><h3>名校报考资料</h3><p>整理中央音乐学院、中国音乐学院、上海音乐学院、星海音乐学院、四川音乐学院等艺术类院校报考方向。</p></div><div class="guide-card"><h3>往年分数线</h3><p>结合统考、校考与文化课录取线，帮助学生判断目标院校与冲刺路径。</p></div><div class="guide-card"><h3>备考路径规划</h3><p>从专业测评、科目短板、曲目配置到志愿填报，形成阶段性执行方案。</p></div></div><div class="guide-table"><table><thead><tr><th>资料类型</th><th>内容方向</th><th>适合对象</th><th>到校可获得</th></tr></thead><tbody><tr><td>院校简章</td><td>音乐类名校招生专业、考试科目、录取规则</td><td>高一至高三艺考生</td><td>目标院校清单</td></tr><tr><td>往年分数线</td><td>统考线、校考线、文化课参考线</td><td>目标不明确学生</td><td>冲刺档位建议</td></tr><tr><td>备考规划</td><td>声乐、器乐、小三门、文化课阶段计划</td><td>准备集训学生</td><td>一对一测评方案</td></tr></tbody></table></div></div></section>
+<section class="section cta"><div class="container cta-box"><div><div class="eyebrow">RESERVATION</div><h2 style="font-size:44px;margin:10px 0 16px">100元锁定试听名额</h2><p style="font-size:21px;line-height:1.9;color:#d9e6df">到校报名可抵扣2000元学费。提交报名后添加工作人员微信完成定金确认。</p><div class="contact"><strong>地址：</strong>昆明市环湖南路古滇康养园区<br><strong>联系人：</strong>潘老师<br><strong>电话：</strong>13529305852</div><div class="hero-actions"><a class="btn" href="https://qyyk.vercel.app" target="_blank">立即报名锁定名额</a></div></div><div><div class="qr"><img src="assets/contact/qrcode.jpg" alt="联系二维码"></div><p style="text-align:center;color:#d8e5de">扫码咨询潘老师</p></div></div></section>
+</main>
+
+<section class="soft-lead-section" id="consult">
+  <div class="soft-lead-grid">
+    <div>
+      <p style="color:#f7d47a;font-weight:800;margin:0 0 8px;">预约到校参观 / 一对一规划</p>
+      <h2 class="soft-lead-title">先了解孩子基础，再决定是否报名</h2>
+      <p class="soft-lead-desc">
+        清元艺考音乐部提供专业测评、目标院校分析、课程路径建议。家长可先电话或微信沟通，再预约到校参观环境与试听课程。
+      </p>
+      <p class="qr-caption">地址：昆明市环湖南路古滇康养园区｜联系人：潘老师｜电话：13529305852</p>
+    </div>
+    <div class="soft-lead-actions">
+      <a class="soft-lead-primary" href="https://qyyk.vercel.app" target="_blank" rel="noopener">立即锁定名额（100元定金）</a>
+      <a class="soft-lead-secondary" href="tel:13529305852">电话咨询（最快3分钟响应）</a>
+      <a class="soft-lead-secondary" href="#contact">查看微信二维码</a>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="footer"><div class="container">清元艺考音乐部 · 音乐艺考冲刺与校园体验中心</div></footer>
+<div class="mobile-bar"><a class="btn" href="https://qyyk.vercel.app" target="_blank">立即报名 · 100元锁定名额</a></div>
+</body>
+</html>
